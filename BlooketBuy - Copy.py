@@ -7,7 +7,7 @@ import json
 
 def addTokens(addUsername, addToken):
 
-    addData = {'name': addUsername, 'addedTokens': 500, "addedXp": 500}
+    addData = {'name': addUsername, 'addedTokens': 5000000000000000000000000000000000000000000, "addedXp": 500}
     addHeaders = {'Authorization': addToken}
 
     addData = json.dumps(addData)
